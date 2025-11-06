@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Englisch Vokabel Lerner</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="quiz-container">
+
+  <!-- Startbildschirm -->
+  <div id="start-screen">
+    <h1>Englisch Vokabel Lerner</h1>
+    <div class="menu-buttons">
+      <button class="category-btn" data-category="1">Kategorie 1 (Seite 192)</button>
+      <button class="category-btn" data-category="2">Kategorie 2 (Seite 193)</button>
+      <button class="category-btn" data-category="3">Kategorie 3 (Seite 194)</button>
+    </div>
+    <div class="footer">
+      <span class="left">9e</span>
+      <span class="right">Created by Lenny</span>
+    </div>
+  </div>
+
+  <!-- Fragebildschirm -->
+  <div id="question-screen" class="hidden">
+    <div id="progress-wrapper">
+      <div id="progress-bar"></div>
+    </div>
+    <h2 id="frage"></h2>
+    <ul id="antworten"></ul>
+    <div id="timer">Zeit: <span id="time">15</span>s</div>
+    <button id="next-btn" class="hidden">Nächste Frage ➡️</button>
+  </div>
+
+  <!-- Ergebnisbildschirm -->
+  <div id="result-screen" class="hidden">
+    <h2>🎉 Ergebnis</h2>
+    <p id="score"></p>
+    <h3>Highscore</h3>
+    <ul id="highscores"></ul>
+    <button id="restart-btn">🏠 Zum Startmenü</button>
+    <p id="credits">Created by Lenny</p>
+  </div>
+
+</div>
+<script src="script.js"></script>
+</body>
+</html>
